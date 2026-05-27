@@ -1,0 +1,8 @@
+# Build output
+/wordforge
+/wordforge.exe
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
